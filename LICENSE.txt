@@ -1,0 +1,40 @@
+Reg Checker
+© 2026 @byAlinka. All rights reserved. / Tüm hakları saklıdır.
+https://github.com/Alistr10/RegChecker
+
+TERMS OF USE (EN)
+
+1. You may download and use this program free of charge for personal use.
+2. You may share the program free of charge if it is unmodified and comes with
+   this file and the @byAlinka signature. Please give the GitHub address above.
+3. Without written permission you may not:
+   - remove or change the @byAlinka signature, name or copyright notice,
+   - publish the program under your own or any other name,
+   - distribute modified versions,
+   - sell it.
+4. To ask for permission, write in "Issues" on the GitHub page above.
+
+The program is provided "as is", without warranty of any kind. To the extent
+permitted by law, the author is not liable for damages arising from its use.
+Back up before important changes.
+Microsoft and Windows are trademarks of Microsoft. This program is not
+affiliated with Microsoft.
+
+------------------------------------------------------------------------
+KULLANIM KOŞULLARI (TR)
+
+1. Bu programı kişisel olarak ücretsiz indirip kullanabilirsiniz.
+2. Programı değiştirmeden, bu dosya ve @byAlinka imzasıyla birlikte
+   ücretsiz paylaşabilirsiniz. Lütfen yukarıdaki GitHub adresini verin.
+3. Yazılı izin almadan:
+   - @byAlinka imzasını, adını ya da telif yazısını silemez, değiştiremezsiniz,
+   - programı kendi adınızla ya da başka bir adla yayınlayamazsınız,
+   - değiştirilmiş sürümlerini dağıtamazsınız,
+   - ücret karşılığı satamazsınız.
+4. İzin istemek için yukarıdaki GitHub sayfasından "Issues" bölümüne yazın.
+
+Program olduğu gibi sunulur; hiçbir garanti verilmez. Kullanımdan doğabilecek
+zararlardan, yasaların izin verdiği ölçüde, hazırlayan sorumlu değildir.
+Önemli değişikliklerden önce yedek alın.
+Microsoft ve Windows, Microsoft'un ticari markalarıdır. Bu programın Microsoft
+ile bir ilgisi yoktur.
